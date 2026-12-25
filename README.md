@@ -4,7 +4,7 @@ Güncel haberleri tek yerde gösteren bir web sitesi. Kullanıcı haberleri kate
 
 ![Gündem Defteri ekran görüntüsü](docs/ekran-goruntusu.png)
 
-**Canlı link:** `BURAYA_NETLIFY_LINKINI_YAZ`
+**Canlı link:** https://gundem-defteri.netlify.app
 
 ## Özellikler
 
@@ -56,17 +56,30 @@ Terminalde görünen adresi tarayıcıda aç. Testler için `npm test`, yayın s
 | `server/parse.js` | RSS/Atom verisini çözme |
 | `netlify/functions/haberler.mjs` | Haberleri veren fonksiyon |
 
-## Yapay zekanın kullanımı
+## Projeyi nasıl geliştirdim?
 
-Geliştirmede Claude kullanıldı.
+Gündem Defteri'ni Web Geliştirme ve Yapay Zeka eğitiminin bitirme projesi olarak hazırladım. Amacım, güvendiğim haber kaynaklarını tek bir web sitesinde toplamaktı. Gündemi takip etmek isteyen biri normalde birçok haber sitesine ayrı ayrı girip vakit kaybediyor. Bu sitede farklı kaynakların haberleri aynı sayfada görülebiliyor, istenen haber deftere kaydedilip üzerine not yazılabiliyor.
 
-| Aşama | Nasıl kullanıldı |
+Tasarımda koyu renkli ve sade bir görünüm tercih ettim.
+
+Geliştirme boyunca yapay zeka asistanı olarak Claude'u kullandım.
+
+### Benim yaptıklarım
+
+- Projenin fikrini ve amacını belirledim: farklı haber kaynaklarını tek sitede toplamak.
+- Koyu renkli ve sade tasarımı seçtim.
+- Projeyi eğitim yönergesindeki maddelerle karşılaştırdım ve eksikleri adım adım tamamladım.
+- Haber kaynaklarını yeterli bulmadım ve artırılmasını istedim. Böylece Hürriyet, Habertürk ve BBC Türkçe siteye eklendi.
+- GitHub'da herkese açık bir depo oluşturup projeyi yükledim ve Netlify'da yayına aldım.
+
+### Yapay zekayı nasıl kullandım?
+
+| Aşama | Claude'dan nasıl yararlandım |
 | --- | --- |
-| Planlama | Sitenin özelliklerini, ekranlarını ve veri modelini planladı |
-| Geliştirme | React bileşenlerini, CSS'i ve haber okuyan fonksiyonu yazdı |
-| Test ve hata ayıklama | Otomatik testleri yazdı, siteyi tarayıcıda deneyip görünüm hatalarını düzeltti |
-| Dokümantasyon | README taslağını hazırladı |
-
-**Benim yaptıklarım:** `BURAYA KENDİ KATKINI YAZ (fikir, denemeler, değişiklikler, yayına alma)`
+| Planlama | Sitenin özelliklerini, ekranlarını ve veri modelini Claude ile planladım |
+| Geliştirme | React bileşenlerini, CSS'i ve haber okuyan fonksiyonu Claude'a yazdırdım |
+| Kaynak ekleme | Yeni haber akışlarını Claude'a denettim; çalışanlar eklendi, aylardır güncellenmeyen Hürriyet Ekonomi akışı elendi |
+| Test ve hata ayıklama | Otomatik testleri Claude'a yazdırdım; site tarayıcıda denendi ve BBC haberlerinin görsellerinin bulunamaması gibi hatalar düzeltildi |
+| Dokümantasyon | README'yi Claude ile birlikte hazırladım |
 
 Haberlerin hakları kaynaklarına aittir; site yalnızca başlık, kısa özet ve kaynağa bağlantı gösterir.
